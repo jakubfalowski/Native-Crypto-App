@@ -1,50 +1,51 @@
-# Welcome to your Expo app 👋
+# 📱 CryptoApp
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplikacja mobilna napisana w **React Native (Expo + TypeScript)**, prezentująca dane kryptowalut w czasie rzeczywistym z API [Coinpaprika](https://api.coinpaprika.com/).  
+Projekt został uporządkowany zgodnie z dobrymi praktykami:
 
-## Get started
+- ✅ **Czysta struktura katalogów** (`src/` na logikę, `app/` dla ekranów)  
+- ✅ **Aliasy importów** (`@/…` dzięki `babel-plugin-module-resolver` i `tsconfig.json`)  
+- ✅ **State management przez Zustand** (lekki i czytelny store)  
+- ✅ **React Query** do obsługi API i cache’owania danych  
+- ✅ **Persistencja** przez `AsyncStorage` (watchlista zapisywana między sesjami)  
+- ✅ **Optymalizacja list** z `FlashList` (wydajność > FlatList)  
+- ✅ **Obsługa SafeArea** i spójny **dark mode**  
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## ✨ Funkcjonalności
 
-2. Start the app
+- 🔍 **Markets** – lista kryptowalut z ceną, zmianą % i możliwością wyszukiwania  
+- ⭐ **Watchlist** – dodawanie i usuwanie ulubionych kryptowalut, zapisywanych lokalnie  
+- 📊 **Szczegóły coina** – widok monety z aktualną ceną i prostym wykresem historycznym  
+- 📱 **Responsywny UI** – dopasowany do systemowego motywu, z ciemnym motywem  
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## 🛠️ Stack technologiczny
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- [Expo](https://expo.dev/) (React Native)  
+- [TypeScript](https://www.typescriptlang.org/)  
+- [Expo Router](https://expo.github.io/router/docs)  
+- [React Query](https://tanstack.com/query/latest)  
+- [Zustand](https://zustand-demo.pmnd.rs/)  
+- [AsyncStorage](https://react-native-async-storage.github.io/async-storage/)  
+- [FlashList](https://shopify.github.io/flash-list/)  
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
-
-When you're ready, run:
+## 🚀 Instalacja
 
 ```bash
-npm run reset-project
-```
+# 1. Klon repozytorium
+git clone https://github.com/twoj-user/SeniorCryptoApp.git
+cd SeniorCryptoApp
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+# 2. Instalacja zależności
+npm install
 
-## Learn more
+# 3. Dołączenie paczek expo
+npx expo install @react-native-async-storage/async-storage react-native-safe-area-context
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+# 4. Start aplikacji
+npm run start
